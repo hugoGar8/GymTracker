@@ -833,6 +833,90 @@ const ROUTINES = [
     legacyStorage: true,
   },
   {
+    id: 'pablo_diciembre',
+    nombre: 'Pablo - Diciembre',
+    meta: '4 días · pliometría, fuerza, hipertrofia y cardio',
+    dias: [
+      {
+        id: 'dia1', label: 'Día 1', shortLabel: 'Día 1', color: 'd1',
+        bloques: [
+          { id: 'pliometria', nombre: 'Pliometría', icon: 'ti-bounce-right', ejercicios: [
+            { id: 'broad_jumps', nombre: 'Broad jumps · Saltos horizontales', schema: '2×4', sets: 2 },
+          ]},
+          { id: 'fuerza', nombre: 'Fuerza', icon: 'ti-barbell', ejercicios: [
+            { id: 'sentadilla_cajon', nombre: 'Sentadilla a cajón', schema: '4×4-5 · RIR 2 · 3 min', sets: 4 },
+            { id: 'remo_tumbado', nombre: 'Remo tumbado', schema: '4×4-5 · RIR 2 · 3 min', sets: 4 },
+          ]},
+          { id: 'hipertrofia', nombre: 'Hipertrofia y compensación', icon: 'ti-dumbbell', ejercicios: [
+            { id: 'bulgaras', nombre: 'Búlgaras · Superserie 1', schema: '2×8/pierna', sets: 2 },
+            { id: 'jalon_supino', nombre: 'Jalón agarre supino · Superserie 1', schema: '2×8-10', sets: 2 },
+            { id: 'press_pallof', nombre: 'Press Pallof · Superserie 2', schema: '2×10/lado', sets: 2 },
+            { id: 'face_pulls', nombre: 'Face pulls · Superserie 2', schema: '2×12-15', sets: 2 },
+          ]},
+        ]
+      },
+      {
+        id: 'dia2', label: 'Día 2', shortLabel: 'Día 2', color: 'd2',
+        bloques: [
+          { id: 'pliometria', nombre: 'Pliometría', icon: 'ti-bounce-right', ejercicios: [
+            { id: 'med_ball_slams', nombre: 'Med ball slams · Lanzamiento al suelo', schema: '2×5', sets: 2 },
+            { id: 'flexiones_despegue', nombre: 'Alternativa: flexiones con despegue de manos', schema: '2×5', sets: 2 },
+          ]},
+          { id: 'fuerza', nombre: 'Fuerza', icon: 'ti-barbell', ejercicios: [
+            { id: 'push_press', nombre: 'Push press', schema: '3×3 · 2 min · mantener velocidad', sets: 3 },
+            { id: 'dominadas_lastradas', nombre: 'Dominadas lastradas', schema: '4×5 · RIR 2 · 3 min', sets: 4 },
+            { id: 'peso_muerto_rumano', nombre: 'Peso muerto rumano', schema: '3×5 · RIR 2-3 · 3 min', sets: 3 },
+          ]},
+          { id: 'hipertrofia', nombre: 'Hipertrofia y compensación', icon: 'ti-dumbbell', ejercicios: [
+            { id: 'press_inclinado', nombre: 'Press inclinado máquina/mancuernas · Superserie 1', schema: '2×8-10', sets: 2 },
+            { id: 'remo_una_mano', nombre: 'Remo a 1 mano apoyado en banco · Superserie 1', schema: '2×8/brazo', sets: 2 },
+            { id: 'pajaros_polea', nombre: 'Pájaros en polea · Superserie 2', schema: '2×10', sets: 2 },
+            { id: 'rueda_abdominal', nombre: 'Rueda abdominal · Superserie 2', schema: '2×10', sets: 2 },
+          ]},
+        ]
+      },
+      {
+        id: 'dia3', label: 'Día 3', shortLabel: 'Día 3', color: 'd3',
+        bloques: [
+          { id: 'pliometria', nombre: 'Pliometría', icon: 'ti-bounce-right', ejercicios: [
+            { id: 'lanzamiento_rotacional', nombre: 'Lanzamiento rotacional de balón medicinal', schema: '2×5/lado', sets: 2 },
+            { id: 'lanzamiento_multipower', nombre: 'Alternativa: lanzamiento multipower', schema: '2×5', sets: 2 },
+          ]},
+          { id: 'fuerza', nombre: 'Fuerza', icon: 'ti-barbell', ejercicios: [
+            { id: 'tiron_barra', nombre: 'Tirón con barra', schema: '3×4 · carga moderada · 2-3 min', sets: 3 },
+            { id: 'step_up_carga', nombre: 'Step up con carga', schema: '3×5/pierna · 2-3 min', sets: 3 },
+            { id: 'landmine_clean_rotational_press', nombre: 'Landmine clean to rotational press', schema: '3×5/lado · RIR 2 · 2-3 min', sets: 3 },
+          ]},
+          { id: 'hipertrofia', nombre: 'Hipertrofia y compensación', icon: 'ti-dumbbell', ejercicios: [
+            { id: 'remo_unilateral_polea', nombre: 'Remo unilateral en polea · Superserie 1', schema: '2×8/lado', sets: 2 },
+            { id: 'landmine_rotation', nombre: 'Landmine rotation · Superserie 1', schema: '2×8/lado', sets: 2 },
+            { id: 'curl_martillo', nombre: 'Curl de bíceps martillo · Superserie 2', schema: '2×12', sets: 2 },
+            { id: 'triceps_polea_cruzada', nombre: 'Tríceps en polea cruzada · Superserie 2', schema: '2×12', sets: 2 },
+          ]},
+        ]
+      },
+      {
+        id: 'dia4', label: 'Día 4', shortLabel: 'Día 4', color: 'd4',
+        bloques: [
+          { id: 'cardio_continuo', nombre: 'Cardio continuo', icon: 'ti-heart-rate-monitor', ejercicios: [
+            { id: 'zona_aerobica', nombre: 'Cardio en zona aeróbica cómoda', schema: '30 min · ritmo constante', sets: 1 },
+          ]},
+          { id: 'intervalos', nombre: 'Intervalos', icon: 'ti-timeline-event', ejercicios: [
+            { id: 'intervalos_16', nombre: '8 intervalos: 30 s fuertes + 90 s suaves', schema: '16 min', sets: 1 },
+          ]},
+          { id: 'vuelta_calma', nombre: 'Movilidad y vuelta a la calma', icon: 'ti-walk', ejercicios: [
+            { id: 'cardio_suave', nombre: 'Cardio suave', schema: '3 min', sets: 1 },
+            { id: 'movilidad_toracica', nombre: 'Movilidad torácica', schema: 'Según necesidad', sets: 1 },
+            { id: 'movilidad_hombros', nombre: 'Movilidad de hombros', schema: 'Según necesidad', sets: 1 },
+            { id: 'estiramiento_dorsales', nombre: 'Estiramiento de dorsales', schema: 'Según necesidad', sets: 1 },
+            { id: 'estiramiento_pectorales', nombre: 'Estiramiento de pectorales', schema: 'Según necesidad', sets: 1 },
+            { id: 'movilidad_cadera', nombre: 'Movilidad de cadera', schema: 'Según necesidad', sets: 1 },
+          ]},
+        ]
+      },
+    ]
+  },
+  {
     id: 'pablo_primera_fase',
     nombre: 'Pablo - Primera fase',
     meta: '4 semanas · 3 días · pliometría, fuerza e hipertrofia',
